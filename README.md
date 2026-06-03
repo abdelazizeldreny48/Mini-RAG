@@ -1,1 +1,1 @@
-# MIni-RAG
+# Mini-RAG
